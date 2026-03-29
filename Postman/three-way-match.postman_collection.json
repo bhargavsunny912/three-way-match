@@ -1,0 +1,112 @@
+{
+  "info": {
+    "_postman_id": "1afbb8f3-e9bb-479c-8efc-eef9a771582c",
+    "name": "My Collection",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52603103",
+    "_collection_link": "https://go.postman.co/collection/52603103-1afbb8f3-e9bb-479c-8efc-eef9a771582c?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "upload document",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "documentType",
+              "value": "po",
+              "type": "text",
+              "uuid": "adab4fe8-7bc5-49b9-aaf0-3d19a50ce41b"
+            },
+            {
+              "key": "file",
+              "type": "file",
+              "uuid": "fbbd05d1-f3c0-45b7-9f08-013c52737415",
+              "src": "PO.pdf"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8000/upload",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "upload"
+          ]
+        },
+        "description": "This is a GET request and it is used to \"get\" data from an endpoint. There is no request body for a GET request, but you can use query parameters to help specify the resource you want data on (e.g., in this request, we have `id=1`).\n\nA successful GET response will have a `200 OK` status, and should include some kind of response body - for example, HTML web content or JSON data."
+      },
+      "response": []
+    },
+    {
+      "name": "match data",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/match/PO10",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "match",
+            "PO10"
+          ],
+          "query": [
+            {
+              "key": "poNumber",
+              "value": "PO10",
+              "type": "text",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get document by Id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/getDocument/69c8b9c1c83ac7779f70bdf0",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "getDocument",
+            "69c8b9c1c83ac7779f70bdf0"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

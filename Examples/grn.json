@@ -1,0 +1,200 @@
+{
+    "message": "Data parsed and stored in db",
+    "data": {
+        "grnNumber": "CI4000020234",
+        "poNumber": "CI4PO05788",
+        "grnDate": "24-3-2026",
+        "items": [
+            {
+                "itemCode": "11423",
+                "description": "psm Cheesy Spicy Veg Momos 24.0 Pieces",
+                "receivedQuantity": 50,
+                "_id": "69c932ae57fab0124c91e902"
+            },
+            {
+                "itemCode": "11797",
+                "description": "Meatigo Hot Wings 250.0 g",
+                "receivedQuantity": 75,
+                "_id": "69c932ae57fab0124c91e903"
+            },
+            {
+                "itemCode": "18003",
+                "description": "Meatigo Chicken Curry Cut Skinless Frozen 450.0 g",
+                "receivedQuantity": 30,
+                "_id": "69c932ae57fab0124c91e904"
+            },
+            {
+                "itemCode": "18004",
+                "description": "Meatigo Chicken Boneless Breast Frozen 450.0 g",
+                "receivedQuantity": 30,
+                "_id": "69c932ae57fab0124c91e905"
+            },
+            {
+                "itemCode": "205950",
+                "description": "psm Frozen Pork Pepperoni Salami 100.0 g",
+                "receivedQuantity": 40,
+                "_id": "69c932ae57fab0124c91e906"
+            },
+            {
+                "itemCode": "253430",
+                "description": "psm Pork Salami 200.0 g",
+                "receivedQuantity": 75,
+                "_id": "69c932ae57fab0124c91e907"
+            },
+            {
+                "itemCode": "33387",
+                "description": "psm Frozen Chicken Chilli Salami 200.0 g",
+                "receivedQuantity": 75,
+                "_id": "69c932ae57fab0124c91e908"
+            },
+            {
+                "itemCode": "33390",
+                "description": "psm Chicken Seekh Kebab 500.0 g",
+                "receivedQuantity": 272,
+                "_id": "69c932ae57fab0124c91e909"
+            },
+            {
+                "itemCode": "398656",
+                "description": "Meatigo Chicken Drumsticks 450.0 g",
+                "receivedQuantity": 270,
+                "_id": "69c932ae57fab0124c91e90a"
+            },
+            {
+                "itemCode": "414867",
+                "description": "psm Chinese Veg Spring Rolls 240.0 g",
+                "receivedQuantity": 25,
+                "_id": "69c932ae57fab0124c91e90b"
+            },
+            {
+                "itemCode": "432518",
+                "description": "Meatigo Chicken Kheema 450.0 g",
+                "receivedQuantity": 360,
+                "_id": "69c932ae57fab0124c91e90c"
+            },
+            {
+                "itemCode": "4459",
+                "description": "psm Original Chicken Momos 24.0 Pieces",
+                "receivedQuantity": 475,
+                "_id": "69c932ae57fab0124c91e90d"
+            },
+            {
+                "itemCode": "4460",
+                "description": "psm Spicy Chicken Momos 24.0 Pieces",
+                "receivedQuantity": 325,
+                "_id": "69c932ae57fab0124c91e90e"
+            },
+            {
+                "itemCode": "4461",
+                "description": "psm Veg & Paneer Momos 24.0 Pieces",
+                "receivedQuantity": 75,
+                "_id": "69c932ae57fab0124c91e90f"
+            },
+            {
+                "itemCode": "453259",
+                "description": "psm Chicken Cheese & Onion Sausage 250.0 g",
+                "receivedQuantity": 40,
+                "_id": "69c932ae57fab0124c91e910"
+            },
+            {
+                "itemCode": "4694",
+                "description": "psm Original Chicken Momos 10.0 Pieces",
+                "receivedQuantity": 450,
+                "_id": "69c932ae57fab0124c91e911"
+            },
+            {
+                "itemCode": "4697",
+                "description": "psm Veg & Paneer Momos 10.0 Pieces",
+                "receivedQuantity": 400,
+                "_id": "69c932ae57fab0124c91e912"
+            },
+            {
+                "itemCode": "469735",
+                "description": "Meatigo Everyday Chicken Breast (Frozen) 150.0 g",
+                "receivedQuantity": 90,
+                "_id": "69c932ae57fab0124c91e913"
+            },
+            {
+                "itemCode": "4699",
+                "description": "psm Pork Sausage 250.0 g",
+                "receivedQuantity": 40,
+                "_id": "69c932ae57fab0124c91e914"
+            },
+            {
+                "itemCode": "4700",
+                "description": "psm Pork Ham 200.0 g",
+                "receivedQuantity": 50,
+                "_id": "69c932ae57fab0124c91e915"
+            },
+            {
+                "itemCode": "470663",
+                "description": "psm Whole Wheat Momos - Veg & Paneer 330.0 g",
+                "receivedQuantity": 40,
+                "_id": "69c932ae57fab0124c91e916"
+            },
+            {
+                "itemCode": "49168",
+                "description": "psm Peri Peri Veg Momos 15.0 Pieces",
+                "receivedQuantity": 80,
+                "_id": "69c932ae57fab0124c91e917"
+            },
+            {
+                "itemCode": "498695",
+                "description": "psm Chicken Salami 200.0 g",
+                "receivedQuantity": 25,
+                "_id": "69c932ae57fab0124c91e918"
+            },
+            {
+                "itemCode": "507809",
+                "description": "psm Pizza Minis Chicken Tikka 180.0 g",
+                "receivedQuantity": 50,
+                "_id": "69c932ae57fab0124c91e919"
+            },
+            {
+                "itemCode": "598770",
+                "description": "psm Pork Breakfast Bacon 150.0 g",
+                "receivedQuantity": 36,
+                "_id": "69c932ae57fab0124c91e91a"
+            },
+            {
+                "itemCode": "6664",
+                "description": "psm Chicken Sausages 250.0 g",
+                "receivedQuantity": 380,
+                "_id": "69c932ae57fab0124c91e91b"
+            },
+            {
+                "itemCode": "730016",
+                "description": "psm Whole Wheat Chicken Momos 330.0 g",
+                "receivedQuantity": 80,
+                "_id": "69c932ae57fab0124c91e91c"
+            },
+            {
+                "itemCode": "750414",
+                "description": "psm Super Saver Chicken Momo Pack (Chef Momos) 1.0 kg",
+                "receivedQuantity": 72,
+                "_id": "69c932ae57fab0124c91e91d"
+            },
+            {
+                "itemCode": "755774",
+                "description": "psm Chicken & Cheese Momos 540.0 g",
+                "receivedQuantity": 25,
+                "_id": "69c932ae57fab0124c91e91e"
+            },
+            {
+                "itemCode": "790919",
+                "description": "Meatigo Everyday Fish Fillet 200.0 g",
+                "receivedQuantity": 30,
+                "_id": "69c932ae57fab0124c91e91f"
+            },
+            {
+                "itemCode": "81521",
+                "description": "psm Peri Peri Chicken Momos 250.0 g",
+                "receivedQuantity": 640,
+                "_id": "69c932ae57fab0124c91e920"
+            }
+        ],
+        "_id": "69c932ae57fab0124c91e901",
+        "createdAt": "2026-03-29T14:09:50.834Z",
+        "updatedAt": "2026-03-29T14:09:50.834Z",
+        "__v": 0
+    }
+}
